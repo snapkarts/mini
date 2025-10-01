@@ -49,6 +49,11 @@ npm start
 - **Database**: (Add your database technology)
 - **Authentication**: (Add authentication method)
 
+## Contributors
+
+- [@username1](https://github.com/username1)
+- [@username2](https://github.com/username2)
+
 ## Contributing
 
 1. Fork the repository
